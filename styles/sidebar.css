@@ -22,8 +22,9 @@
   background-color: rgb(235, 235, 235);
 }
 
-.sidebar-link img{
-  height: 24px;
+.sidebar-link svg{
+  height: 30px !important;
+  width: 30px !important;
   margin-bottom: 7px;
 }
 
