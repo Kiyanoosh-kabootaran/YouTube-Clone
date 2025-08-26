@@ -21,7 +21,7 @@
 <body>
   <div class="header">
     <div class="left-section">
-      <img class="hamburger-menu" src="icons/hamburger-menu.svg">
+      <img onclick="showMotionSidebar()" class="hamburger-menu" src="icons/hamburger-menu.svg">
       <img class="youtube-logo" src="icons/youtube-logo.svg">
     </div>
     <div class="middle-section">
@@ -82,7 +82,7 @@
 
   <div class="motion-sidebar">
     <div class="youtube-logo">
-      <img class="hamburger-menu" src="icons/hamburger-menu.svg">
+      <img onclick="showMotionSidebar()" class="hamburger-menu" src="icons/hamburger-menu.svg">
       <img class="youtube-logo" src="icons/youtube-logo.svg">
     </div>
 
@@ -165,6 +165,8 @@
       <div class="sections-border"></div>
     </div>
   </div>
+
+  <div class="layer"></div>
 
   <div class="video-grid">
     <div class="video-preview">
@@ -538,6 +540,6 @@
 
 </div>
   </div>
-
+  <script src="scripts/motion-sidebar.js"></script>
 </body>
 </html>
