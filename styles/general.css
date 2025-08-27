@@ -9,4 +9,9 @@ p{
   padding-top: 80px;
   padding-left: 96px;
   padding-right: 25px;
+  overflow: auto;
+}
+
+.body-scrolling{
+  overflow: hidden;
 }
